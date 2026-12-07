@@ -1,24 +1,17 @@
 
-# Power BI temporary and backup files
+# Power BI temporary, recovery, and backup files
 *.pbix.autorecover
 *.pbit.autorecover
+*.pbix~
+*.pbit~
 *.tmp
 *.temp
 ~$*
 
-# Excel temporary files
+# Excel and Office lock files
 ~$*.xlsx
 ~$*.xls
-
-# Python (if used in future)
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-.env
-
-# Jupyter Notebook
-.ipynb_checkpoints/
+~$*.xlsm
 
 # Windows files
 Thumbs.db
@@ -27,7 +20,7 @@ Desktop.ini
 # macOS files
 .DS_Store
 
-# VS Code settings
+# Local VS Code settings
 .vscode/
 
 # Log files
